@@ -42,19 +42,6 @@ NREL WIND Toolkit — 4,326 HR-LR pairs (100×100 HR / 20×20 LR), 4-hour interv
  
 ---
  
-## Setup
- 
-```bash
-git clone https://github.com/your-repo/WS-SRNet.git
-pip install -r requirements.txt
-python train.py --dataset_dir ./dataset --wavelet sym7 --learning_rate 1e-4 --total_steps 21600
-python evaluate.py --checkpoint ./checkpoints/best.pth --metrics psnr ssim rmse
-```
- 
-**Environment:** PyTorch 2.4.0 · Python 3.9 · CUDA 11.8 · RTX 3090 Ti
- 
----
- 
 ## Citation
  
 ```bibtex
