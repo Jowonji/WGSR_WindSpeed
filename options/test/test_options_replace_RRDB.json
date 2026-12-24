@@ -8,8 +8,8 @@
         "test": {
             "name": "Wind_Speed_test",
             "mode": "LRHR",
-            "dataroot_HR": "/home/wj/works/SR-project/WSdata/test/HR/",
-            "dataroot_LR": "/home/wj/works/SR-project/WSdata/test/LR/",
+            "dataroot_HR": "WSdata/test/HR/",
+            "dataroot_LR": "WSdata/test/LR/",
             "phase": "test",
             "scale": 5,
             "data_type": "img"
