@@ -1,5 +1,5 @@
 {
-    "name": "WGSR_test_ComplexUNet",
+    "name": "WS_SRNet_test",
     "is_train": false,
     "model": "srragan",
     "scale": 5,
@@ -8,21 +8,19 @@
         "test": {
             "name": "Wind_Speed_test",
             "mode": "LRHR",
-            "dataroot_HR": "/home/wj/works/SR-project/WSdata/test/HR/",
-            "dataroot_LR": "/home/wj/works/SR-project/WSdata/test/LR/",
+            "dataroot_HR": "WSdata/test/HR/",
+            "dataroot_LR": "WSdata/test/LR/",
             "phase": "test",
             "scale": 5,
             "data_type": "img"
         }
     },
     "path": {
-        "root": "./experiments/test_ComplexUNet/",
-        "pretrain_model_G": "experiments/test_ComplexUNet/experiments/WGSR_1level_G_ComplexUNet/models/latest_G.pth",
-        "results": "./experiments/test_ComplexUNet/results",
-        "log": "./experiments/test_ComplexUNet/results"
+        "root": "./",
+        "pretrain_model_G": "./experiments/WS_SRNet_paper/experiments/WGSR_1level_G_WS_SRNet_paper/models/latest_G.pth"
     },
     "network_G": {
-        "which_model_G": "ComplexUNet",
+        "which_model_G": "WS_SRNet",
         "norm_type": null,
         "mode": "CNA",
         "nf": 64,

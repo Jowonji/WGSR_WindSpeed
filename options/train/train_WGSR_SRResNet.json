@@ -9,8 +9,8 @@
         "train": {
             "name": "Wind_Speed_train",
             "mode": "LRHR",
-            "dataroot_HR": "/home/wj/works/SR-project/WSdata/train/HR/",
-            "dataroot_LR": "/home/wj/works/SR-project/WSdata/train/LR/",
+            "dataroot_HR": "WSdata/train/HR/",
+            "dataroot_LR": "WSdata/train/LR/",
             "subset_file": null,
             "use_shuffle": true,
             "n_workers": 8,
@@ -22,8 +22,8 @@
         "val": {
             "name": "Wind_Speed_Dataset_test",
             "mode": "LRHR",
-            "dataroot_HR": "/home/wj/works/SR-project/WSdata/val/HR/",
-            "dataroot_LR": "/home/wj/works/SR-project/WSdata/val/LR/"
+            "dataroot_HR": "WSdata/val/HR/",
+            "dataroot_LR": "WSdata/val/LR/"
         }
     },
     "path": {

@@ -9,8 +9,8 @@
         "train": {
             "name": "DIV2K",
             "mode": "LRHR",
-            "dataroot_HR": "/kuacc/users/ckorkmaz14/datasets/DIV2K/DIV2K_train_HR/",
-            "dataroot_LR": "/kuacc/users/ckorkmaz14/datasets/DIV2K/DIV2K_train_LR_bicubic/X4/",
+            "dataroot_HR": "datasets/DIV2K/DIV2K_train_HR/",
+            "dataroot_LR": "datasets/DIV2K/DIV2K_train_LR_bicubic/X4/",
             "subset_file": null,
             "use_shuffle": true,
             "n_workers": 8,
@@ -22,13 +22,13 @@
         "val": {
             "name": "val_DIV2K",
             "mode": "LRHR",
-            "dataroot_HR": "/kuacc/users/ckorkmaz14/datasets/DIV2K/DIV2K_valid_HR/",
-            "dataroot_LR": "/kuacc/users/ckorkmaz14/datasets/DIV2K/DIV2K_valid_LR_bicubic/X4/"
+            "dataroot_HR": "datasets/DIV2K/DIV2K_valid_HR/",
+            "dataroot_LR": "datasets/DIV2K/DIV2K_valid_LR_bicubic/X4/"
         }
     },
     "path": {
         "root": "./",
-        "pretrain_model_G": "/kuacc/users/ckorkmaz14/hpc_run/mask_guided_wavelet_sr/pretrained_model/RRDB_PSNR_x4_old_arch.pth"
+        "pretrain_model_G": "pretrained_model/RRDB_PSNR_x4_old_arch.pth"
     },
     "network_G": {
         "which_model_G": "RRDB_net",
